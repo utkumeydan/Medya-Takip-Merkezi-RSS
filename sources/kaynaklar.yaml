@@ -2151,6 +2151,12 @@ kaynaklar:
   tur: rss
   kaynak:
   - github
+- ad: Techzone
+  url: https://techzone.az/tr/feed/
+  kategori: teknoloji
+  tur: rss
+  kaynak:
+  - katkı
 - ad: Teknoblog
   url: https://www.teknoblog.com/feed/
   kategori: teknoloji
